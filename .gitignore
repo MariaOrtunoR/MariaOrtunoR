@@ -1,0 +1,21 @@
+# Herramientas de agentes: configuración local, no forma parte del portfolio
+.agents/
+skills-lock.json
+
+# Documentos personales: el CV no se publica en este repositorio
+*.pdf
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Entornos locales y temporales
+.venv/
+node_modules/
+*.log
+~$*
