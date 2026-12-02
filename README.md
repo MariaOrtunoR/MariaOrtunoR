@@ -29,7 +29,7 @@ Seguimiento de la pandemia en la provincia de Málaga a partir de informes epide
 
 `R` `Shiny` `Python` `JavaScript` `GeoJSON` · 35 pruebas automatizadas de la capa de datos
 
-[Demo](https://mariaortunor.github.io/COVID19-Malaga-Dashboard/) · [Código](https://github.com/MariaOrtunoR/COVID19-Malaga-Dashboard)
+[Ver dashboard](https://mariaortunor.github.io/COVID19-Malaga-Dashboard/) · [GitHub](https://github.com/MariaOrtunoR/COVID19-Malaga-Dashboard)
 
 ### ScraperPEN · estadísticas inmobiliarias
 
@@ -41,7 +41,7 @@ Extracción automatizada de estadísticas de vivienda de segunda mano del Portal
 
 `Python` `Playwright` `pandas` `SQLite` `Leaflet` · 62 códigos postales con datos en la exportación actual
 
-[Demo](https://mariaortunor.github.io/ScraperPEN/) · [Código](https://github.com/MariaOrtunoR/ScraperPEN)
+[Ver dashboard](https://mariaortunor.github.io/ScraperPEN/) · [GitHub](https://github.com/MariaOrtunoR/ScraperPEN)
 
 ## Herramientas
 
