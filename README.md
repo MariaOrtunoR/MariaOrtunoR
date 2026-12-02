@@ -19,29 +19,32 @@ Seis años de experiencia en banca y seguros. Mi trabajo empieza por la pregunta
 
 Dos proyectos públicos que recorren el ciclo completo: del dato bruto al dashboard publicado.
 
-### COVID-19 · Málaga · dashboard histórico
-
-**¿Cómo evolucionó la pandemia en Málaga?**
-
-[![Dashboard de COVID-19 en Málaga: mapa municipal de incidencia y evolución temporal](assets/covid19-malaga.jpg)](https://mariaortunor.github.io/COVID19-Malaga-Dashboard/)
-
-Seguimiento de la pandemia en la provincia de Málaga a partir de informes epidemiológicos dispersos: incidencia municipal a 7 y 14 días, ocupación hospitalaria, distritos y vacunación. Nació en 2021 como dashboard en R y Shiny y en 2026 se migró a una web estática, conservando el análisis y verificando la paridad de los cálculos.
-
-`R` `Shiny` `Python` `JavaScript` `GeoJSON` · 35 pruebas automatizadas de la capa de datos
-
-[Ver dashboard](https://mariaortunor.github.io/COVID19-Malaga-Dashboard/) · [GitHub](https://github.com/MariaOrtunoR/COVID19-Malaga-Dashboard)
-
-### ScraperPEN · estadísticas inmobiliarias
-
-**¿Cómo se mueve el precio de la vivienda de segunda mano en Málaga?**
-
-[![Dashboard de ScraperPEN: evolución del mercado inmobiliario provincial y mapa por código postal](assets/scraperpen.png)](https://mariaortunor.github.io/ScraperPEN/)
-
-Extracción automatizada de estadísticas de vivienda de segunda mano del Portal Estadístico del Notariado y publicación en un dashboard con mapa por código postal. El scraper navega por el portal con Playwright, conserva el histórico en SQLite y exporta un JSON que consume la web, sin base de datos en el sitio publicado.
-
-`Python` `Playwright` `pandas` `SQLite` `Leaflet` · 62 códigos postales con datos en la exportación actual
-
-[Ver dashboard](https://mariaortunor.github.io/ScraperPEN/) · [GitHub](https://github.com/MariaOrtunoR/ScraperPEN)
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://mariaortunor.github.io/COVID19-Malaga-Dashboard/">
+    <img src="assets/covid19-malaga.jpg" alt="Dashboard de COVID-19 en Málaga: mapa municipal de incidencia y evolución temporal" width="100%">
+  </a>
+  <h3>COVID-19 · Málaga</h3>
+  <p><strong>¿Cómo evolucionó la pandemia en Málaga?</strong></p>
+  <p>Incidencia por municipio, ocupación hospitalaria y vacunación.</p>
+  <p><em>2021 · reconstruido en 2026</em></p>
+  <p><code>R</code> <code>Shiny</code> <code>Python</code> <code>JavaScript</code> <code>GeoJSON</code> · 35 pruebas automatizadas</p>
+  <p><a href="https://mariaortunor.github.io/COVID19-Malaga-Dashboard/">Ver dashboard</a> · <a href="https://github.com/MariaOrtunoR/COVID19-Malaga-Dashboard">GitHub</a></p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://mariaortunor.github.io/ScraperPEN/">
+    <img src="assets/scraperpen.png" alt="Dashboard de ScraperPEN: evolución del mercado inmobiliario provincial y mapa por código postal" width="100%">
+  </a>
+  <h3>ScraperPEN</h3>
+  <p><strong>¿Cómo se mueve el precio de la vivienda de segunda mano en Málaga?</strong></p>
+  <p>Precio por metro cuadrado, compraventas e importe medio, por código postal.</p>
+  <p><em>2026</em></p>
+  <p><code>Python</code> <code>Playwright</code> <code>pandas</code> <code>SQLite</code> <code>Leaflet</code> · 62 códigos postales con datos</p>
+  <p><a href="https://mariaortunor.github.io/ScraperPEN/">Ver dashboard</a> · <a href="https://github.com/MariaOrtunoR/ScraperPEN">GitHub</a></p>
+</td>
+</tr>
+</table>
 
 ## Herramientas
 
