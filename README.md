@@ -4,7 +4,7 @@
 
 Málaga, España · [LinkedIn](https://www.linkedin.com/in/mariaortu%C3%B1oroig/) · [Email](mailto:maria.ortunoroig@gmail.com) · [Portfolio](https://mariaortunor.github.io/)
 
-Seis años de experiencia en banca y seguros. Mi trabajo empieza por la pregunta, pasa por el dato —SQL, Python y R— y termina donde se decide: KPIs, dashboards en Qlik Sense y reporting regulatorio y de gestión. Me muevo entre negocio y equipos técnicos: traduzco lo que necesita el negocio en métricas y cuido que el dato sea correcto y trazable. También me aseguro de que lo publicado se entienda y se use.
+Siete años de experiencia en banca y seguros. Mi trabajo empieza por la pregunta, pasa por el dato —SQL, Python y R— y termina donde se decide: KPIs, dashboards en Qlik Sense y reporting regulatorio y de gestión. Me muevo entre negocio y equipos técnicos: traduzco lo que necesita el negocio en métricas y cuido que el dato sea correcto y trazable. También me aseguro de que lo publicado se entienda y se use.
 
 > Empiezo por la pregunta, no por el gráfico.
 
@@ -76,6 +76,6 @@ Hice BI para el negocio asegurador: analicé rentabilidad, siniestralidad, anula
 
 ## English
 
-I understand the data, analyse it and make it make sense. Six years' experience in banking and insurance, working from the question through SQL, Python and R to the decision: KPIs, Qlik Sense dashboards and regulatory and management reporting. I work between business and technical teams, keeping the data correct, traceable and useful for decisions.
+I understand the data, analyse it and make it make sense. Seven years' experience in banking and insurance, working from the question through SQL, Python and R to the decision: KPIs, Qlik Sense dashboards and regulatory and management reporting. I work between business and technical teams, keeping the data correct, traceable and useful for decisions.
 
 Selected work: [COVID-19 Málaga](https://mariaortunor.github.io/COVID19-Malaga-Dashboard/), a pandemic dashboard built in R/Shiny and rebuilt in 2026 as a static web app; and [ScraperPEN](https://mariaortunor.github.io/ScraperPEN/), an automated pipeline and dashboard for second-hand housing statistics.
